@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+> I am a Digital Scholar from Chicago with a passion for technology and a goal of becoming a Computer Scientist. I enjoy learning new skills, solving problems, and exploring opportunities that challenge me to grow both personally and professionally. I am always looking for new experiences that will help me build my knowledge and prepare for a career in technology.
+>
+> I value my family, friends, and community, and I believe that collaboration and continuous learning are essential to success. My goal is to use technology to make a positive impact while continuing to develop as both a student and a future professional.
